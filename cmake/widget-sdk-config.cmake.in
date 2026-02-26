@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/widget-sdk-targets.cmake")
+check_required_components(widget-sdk)
